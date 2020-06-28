@@ -105,3 +105,7 @@ buildsys
 # External Perspetives
 
 # Mobile Menu
+
+# Stimulsoft Report and DashBoard Integration
+
+# Google Data Studio Integration
